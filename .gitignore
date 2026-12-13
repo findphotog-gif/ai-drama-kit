@@ -1,0 +1,5 @@
+.cut_cache/
+__pycache__/
+fonts/*.otf
+fonts/*.ttf
+*.mp4
